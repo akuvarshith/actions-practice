@@ -8,3 +8,15 @@ jobs:
     steps:
       - name: Print a message
         run: echo "Hello from GitHub Actions"
+
+      - name: Show the user name
+        run: whoami
+
+      - name: Show the current folder
+        run: pwd
+
+      - name: Show the operating system
+        run: cat /etc/os-release
+
+      - name: List the files in the current folder
+        run: ls -la
