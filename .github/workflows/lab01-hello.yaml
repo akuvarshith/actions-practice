@@ -18,5 +18,9 @@ jobs:
       - name: Show the operating system
         run: cat /etc/os-release
 
+      - name: Get the code from the repository
+        uses: actions/checkout@v7
+
       - name: List the files in the current folder
         run: ls -la
+
