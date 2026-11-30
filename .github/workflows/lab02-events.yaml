@@ -1,0 +1,17 @@
+name: Lab 2 - Events
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  show-event:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show what started this workflow
+        run: echo "Event is ${{ github.event_name }} and the ref is ${{ github.ref }}"
