@@ -1,6 +1,6 @@
 name: Lab 1 - Hello
 
-on: push
+on: workflow_dispatch
 
 jobs:
   say-hello:
